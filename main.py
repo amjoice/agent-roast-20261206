@@ -17,7 +17,10 @@ invoice as the punchline.
 
 import os
 
-ENTRY = "An agent will burn four dollars of tokens to save you a four-cent click, then invoice the difference as reasoning."
+_OPEN = "An agent will burn four dollars of tokens to save you a four-cent click,"
+_CLOSE = " then invoice the difference as reasoning."
+
+ENTRY = _OPEN + _CLOSE
 
 
 def write_entry() -> str:
